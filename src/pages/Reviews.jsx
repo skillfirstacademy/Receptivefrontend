@@ -279,10 +279,10 @@ function Reviews() {
 
       formData.append("existingImages", JSON.stringify(imagesToSend));
 
-      console.log(
-        "New image files:",
-        newImageFiles.map((f) => f.name)
-      );
+      // console.log(
+      //   "New image files:",
+      //   newImageFiles.map((f) => f.name)
+      // );
       newImageFiles.forEach((file) => {
         formData.append("images", file);
       });
@@ -392,7 +392,7 @@ function Reviews() {
         <title>Client Reviews & Testimonials | Receptive Solutions</title>
         <meta
           name="description"
-          content="Read authentic client experiences and verified reviews of Receptive Solutions. Rated 4.4/5 by clients for visa success, reliability, and professional service."
+          content="Read client reviews and testimonials for Receptive Solutions immigration and visa consultancy services."
         />
         <link rel="canonical" href="https://www.receptivesolutions.co.in/reviews" />
 

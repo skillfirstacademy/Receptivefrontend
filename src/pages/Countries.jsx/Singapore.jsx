@@ -13,12 +13,12 @@ const Singapore = () => {
       {/* ✅ SEO Metadata */}
       <Helmet>
         {/* ✅ SEO Title */}
-        <title>Work in Singapore | S-Pass & Employment Pass Visa Guidance | Receptive Solutions</title>
+        <title>Singapore Immigration & Visa Consultancy | Receptive Solutions</title>
 
         {/* ✅ Meta Description */}
         <meta
           name="description"
-          content="Build your career in Singapore with Receptive Solutions. Expert guidance for S-Pass and Employment Pass (E Pass) visa applications, documentation, and employer matching to help professionals work and thrive in Singapore."
+          content="Get trusted Singapore immigration, work permit and visitor visa services from Receptive Solutions."
         />
 
         {/* ✅ Canonical URL */}

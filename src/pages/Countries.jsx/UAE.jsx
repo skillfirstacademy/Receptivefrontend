@@ -13,10 +13,10 @@ const UAE = () => {
     <>
       {/* ✅ Helmet — SEO Metadata */}
       <Helmet>
-        <title>Immigration & Visa Services – UAE | Receptive Solutions</title>
+        <title>UAE Immigration & Visa Services | Receptive Solutions</title>
         <meta
           name="description"
-          content="Explore Receptive Solutions’ immigration, visa and overseas placement services tailored for the UAE market. Trusted consultants helping UAE-based clients globally."
+          content="Get expert UAE visitor visa, work permit and immigration guidance from Receptive Solutions."
         />
         <link rel="canonical" href="https://www.receptivesolutions.co.in/country/uae" />
 

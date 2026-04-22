@@ -14,12 +14,12 @@ const Europe = () => {
       {/* ✅ SEO Metadata */}
       <Helmet>
         {/* ✅ SEO Title */}
-        <title>Work & Settle in Europe | EU Work Permit & Job Placement | Receptive Solutions</title>
+       <title>Europe Immigration & Visa Consultancy | Receptive Solutions</title>
 
         {/* ✅ Meta Description */}
         <meta
           name="description"
-          content="Work and settle across Europe with Receptive Solutions. Get EU work permit guidance, documentation, and job placement support for skilled and semi-skilled professionals."
+          content="Explore Europe immigration, visitor visa and work permit services with Receptive Solutions."
         />
 
         {/* ✅ Canonical */}

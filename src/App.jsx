@@ -22,6 +22,7 @@ import AllReviews from './AdminPanel/AllReviews'
 import Register from './components/signup/Register'
 import Login from './components/signup/Login'
 import AdminLogin from './components/signup/AdminLogin'
+import NotFound from './pages/NotFound'
 
 function App() {
 
@@ -44,6 +45,7 @@ function App() {
         <Route path="/services" element={<Services />} />  
         <Route path="/register" element={<Register/>}/>
         <Route path="/login"  element={<Login/>}/>
+        <Route path="*" element={<NotFound />} />
 
         {/* //Admin Routes */}
         <Route path="/admin/receptive/users" element={<AllUsers />} />

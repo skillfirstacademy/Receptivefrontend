@@ -1,6 +1,6 @@
 import React from "react";
 import HeroSection from "../components/aboutComponents/HeroSection";
-import ReceptiveAbout from "../components/aboutComponents/RecepriveAbout";
+import ReceptiveAbout from "../components/aboutComponents/ReceptiveAbout";
 import Founder from "../components/aboutComponents/Founder";
 import Immigration from "../components/aboutComponents/Immigration";
 import Properties from "../components/aboutComponents/Properties";

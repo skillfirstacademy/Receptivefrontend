@@ -17,12 +17,12 @@ const Australia = () => {
       {/* ✅ SEO Metadata */}
       <Helmet>
         {/* ✅ SEO Title */}
-        <title>Work, Study & Migrate to Australia | Visa Guidance & PR Pathways | Receptive Solutions</title>
+       <title>Australia Immigration & Visa Services | Receptive Solutions</title>
 
         {/* ✅ Meta Description */}
         <meta
           name="description"
-          content="Migrate to Australia confidently with Receptive Solutions. Expert visa consultancy for Skilled Migration, Employer-Sponsored Visas, Subclass 186 & Subclass 400 programs, and pathways to Australian Permanent Residency."
+          content="Get expert Australia immigration, PR, work permit and study visa guidance from Receptive Solutions."
         />
 
         {/* ✅ Canonical URL */}

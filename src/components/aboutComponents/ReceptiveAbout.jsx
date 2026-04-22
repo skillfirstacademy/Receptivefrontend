@@ -52,7 +52,6 @@ export default function ReceptiveAbout() {
           </div>
         </div>
 
-        {/* Stats Section */}
         
       </div>
     </div>

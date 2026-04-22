@@ -31,12 +31,10 @@ const ContactPage = () => {
     <>
       {/* ✅ SEO */}
       <Helmet>
-        <title>
-          Contact Receptive Solutions | Immigration & Visa Consultancy Mumbai
-        </title>
+        <title>Contact Us | Receptive Solutions</title>
         <meta
           name="description"
-          content="Reach out to Receptive Solutions for immigration and overseas career assistance. Call or visit our Mumbai office today."
+          content="Contact Receptive Solutions in Mumbai for immigration, work visa, study visa and overseas career consultation."
         />
         <link
           rel="canonical"

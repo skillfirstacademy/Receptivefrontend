@@ -18,7 +18,7 @@ const Usa = () => {
         {/* ✅ Meta Description */}
         <meta
           name="description"
-          content="Apply for USA Study, Work, and Tourist Visas with expert help from Receptive Solutions. Trusted consultants helping professionals, students, and families relocate successfully to the United States."
+           content="Begin your USA journey with trusted study visa, work permit and immigration consultancy from Receptive Solutions."
         />
 
         {/* ✅ Canonical URL */}

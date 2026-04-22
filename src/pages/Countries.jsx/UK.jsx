@@ -19,7 +19,7 @@ const UK = () => {
         {/* ✅ Meta Description */}
         <meta
           name="description"
-          content="Apply for UK Study, Work, Skilled Worker, Visitor, or Innovator Visas with expert guidance from Receptive Solutions. Trusted UK immigration consultants helping professionals, students & entrepreneurs settle in the UK."
+          content="Get expert UK immigration, study visa, work permit and visitor visa guidance from Receptive Solutions."
         />
 
         {/* ✅ Canonical URL */}
